@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T19:48:56Z",
+  "generated_at": "2026-11-30T20:48:19Z",
   "season": 2026,
   "source": "Jolpica-F1 API (api.jolpi.ca)",
   "total_rounds": 23,
@@ -1048,6 +1048,56 @@
             "detail": {
               "ferrari": 7,
               "alpine": 18,
+              "cadillac": 0
+            }
+          }
+        }
+      }
+    },
+    {
+      "round": 22,
+      "name": "Qatar Grand Prix",
+      "short": "QAT",
+      "date": "2026-11-29",
+      "sprint": false,
+      "completed": true,
+      "scores": {
+        "gav": {
+          "drivers": {
+            "round": 44,
+            "cumulative": 735,
+            "detail": {
+              "antonelli": 25,
+              "piastri": 15,
+              "hadjar": 4
+            }
+          },
+          "teams": {
+            "round": 59,
+            "cumulative": 1181,
+            "detail": {
+              "mercedes": 43,
+              "red_bull": 16,
+              "williams": 0
+            }
+          }
+        },
+        "nico": {
+          "drivers": {
+            "round": 33,
+            "cumulative": 737,
+            "detail": {
+              "hamilton": 8,
+              "antonelli": 25,
+              "colapinto": 0
+            }
+          },
+          "teams": {
+            "round": 14,
+            "cumulative": 618,
+            "detail": {
+              "ferrari": 14,
+              "alpine": 0,
               "cadillac": 0
             }
           }
